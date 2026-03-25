@@ -1,0 +1,1 @@
+{ "name": "school-crm", "version": "1.0.0", "private": true, "scripts": { "build": "tsc", "start": "node dist/index.js", "dev": "nodemon src/index.ts" }, "dependencies": { "express": "^4.17.1", "mongoose": "^5.11.15", "cors": "^2.8.5", "dotenv": "^8.2.0" }, "devDependencies": { "typescript": "^4.0.5", "ts-node": "^9.0.0", "nodemon": "^2.0.4" }}
